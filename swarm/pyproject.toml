@@ -1,0 +1,37 @@
+[project]
+name = "aegis-swarm"
+version = "0.1.0"
+description = "Multi-agent RL platform for cooperative drone swarm training, evaluation, and 3D visualization"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch>=2.4",
+    "numpy>=1.26",
+    "gymnasium>=0.29",
+    "pettingzoo>=1.24",
+    "onnx>=1.16",
+    "onnxruntime>=1.18",
+    "tensorboard>=2.16",
+    "websockets>=12.0",
+    "fastapi>=0.100",
+    "uvicorn[standard]>=0.24",
+    "python-multipart>=0.0.6",
+    "pillow>=10.0",
+    "hud-python>=0.6.6",
+    "fastmcp>=3.0.2",
+    "modal>=1.5.0",
+]
+
+[project.optional-dependencies]
+# PyBullet 3D sim renderer (frontend PyBullet Sim tab).
+sim = [
+    "pybullet>=3.2.5",
+]
+# stretch: B-roll capture tooling only. If PyBullet/gym-pybullet-drones is
+# installed in a compatible local env, drones_broll.py will use it automatically.
+drones = [
+    "imageio>=2.34",
+    "imageio-ffmpeg>=0.5",
+]
+
+[tool.uv]
+package = false

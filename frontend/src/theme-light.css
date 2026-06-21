@@ -1,0 +1,598 @@
+/**
+ * Notion-inspired light theme — overrides the legacy dark tactical UI.
+ */
+
+.app-shell {
+  --bg: var(--notion-bg);
+  --bg-elevated: var(--notion-bg-white);
+  --bg-panel: var(--notion-bg-white);
+  --line: var(--notion-border);
+  --line-strong: var(--notion-border-strong);
+  --text: var(--notion-text);
+  --muted: var(--notion-text-secondary);
+  --accent: var(--notion-accent);
+  --accent-warm: #d9730d;
+  --accent-soft: var(--notion-accent-soft);
+  color: var(--text);
+  background: var(--notion-bg) !important;
+}
+
+.app-backdrop {
+  display: none;
+}
+
+/* ── Navigation & top bars ─────────────────────────────────────────────── */
+
+.gym-top-bar,
+.sim-top-bar {
+  background: rgba(255, 255, 255, 0.92) !important;
+  border-bottom: 1px solid var(--notion-border) !important;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 rgba(15, 15, 15, 0.04);
+}
+
+.sim-back-link,
+.menu-action,
+.nav-pill,
+.gym-back-btn {
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  border-radius: var(--notion-radius) !important;
+  border: 1px solid var(--notion-border) !important;
+  background: var(--notion-bg-white) !important;
+  color: var(--notion-text) !important;
+  box-shadow: none !important;
+}
+
+.sim-back-link:hover,
+.sim-back-link:focus-visible,
+.menu-action:hover,
+.menu-action:focus-visible,
+.nav-pill:hover:not(:disabled),
+.gym-back-btn:hover {
+  background: rgba(55, 53, 47, 0.04) !important;
+  border-color: var(--notion-border-strong) !important;
+  color: var(--notion-text) !important;
+}
+
+.nav-pill--active {
+  background: var(--notion-accent-soft) !important;
+  color: var(--notion-accent) !important;
+  border-color: transparent !important;
+}
+
+.app-nav {
+  background: rgba(55, 53, 47, 0.04) !important;
+  border: 1px solid var(--notion-border) !important;
+  border-radius: var(--notion-radius) !important;
+}
+
+.sim-title-block span,
+.sim-policy-badge__kicker,
+.menu-card-meta-label,
+.menu-subtitle,
+.menu-kicker,
+.panel-kicker {
+  font-family: 'Inter', sans-serif !important;
+  letter-spacing: 0.02em !important;
+  text-transform: none !important;
+  font-weight: 500 !important;
+}
+
+.sim-title-block strong,
+.menu-title {
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+}
+
+.sim-policy-badge {
+  background: var(--notion-bg-white) !important;
+  border: 1px solid var(--notion-border) !important;
+  box-shadow: var(--notion-shadow) !important;
+  border-radius: var(--notion-radius) !important;
+}
+
+.sim-policy-badge em {
+  background: var(--notion-accent-soft) !important;
+  border-color: transparent !important;
+  color: var(--notion-accent) !important;
+  font-style: normal !important;
+  font-weight: 600 !important;
+}
+
+/* ── Menu ────────────────────────────────────────────────────────────────── */
+
+.app-shell--menu {
+  padding: 32px 40px !important;
+}
+
+.menu-header {
+  margin-bottom: 32px !important;
+}
+
+.menu-title {
+  font-size: 2rem !important;
+}
+
+.menu-grid {
+  gap: 20px !important;
+}
+
+.menu-card {
+  border-radius: var(--notion-radius-lg) !important;
+  background: var(--notion-bg-white) !important;
+  border: 1px solid var(--notion-border) !important;
+  box-shadow: var(--notion-shadow) !important;
+  backdrop-filter: none !important;
+}
+
+.menu-card:hover {
+  border-color: var(--notion-border-strong) !important;
+  background: var(--notion-bg-white) !important;
+  box-shadow: var(--notion-shadow-lg) !important;
+  transform: translateY(-1px) !important;
+}
+
+.menu-card-preview {
+  border-radius: var(--notion-radius) !important;
+  overflow: hidden;
+  border: 1px solid var(--notion-border);
+}
+
+.menu-card-summary {
+  font-size: 0.9375rem !important;
+  line-height: 1.55 !important;
+}
+
+.menu-card-name {
+  font-weight: 600 !important;
+}
+
+/* ── PyBullet sim viewport ───────────────────────────────────────────────── */
+
+.pybullet-sim {
+  background: #e8e8e6;
+}
+
+.pybullet-topline,
+.pybullet-sidecar,
+.pybullet-feed-rail,
+.pybullet-camera-controls {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border: 1px solid var(--notion-border) !important;
+  box-shadow: var(--notion-shadow) !important;
+  backdrop-filter: blur(12px) !important;
+}
+
+.pybullet-topline {
+  inset: 16px 16px auto 16px !important;
+  left: 16px !important;
+  right: 16px !important;
+  top: 16px !important;
+  padding: 10px 14px !important;
+}
+
+.pybullet-title-stack span {
+  color: var(--notion-text-secondary) !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: uppercase !important;
+}
+
+.pybullet-title-stack strong {
+  color: var(--notion-text) !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+
+.pybullet-live-cluster span {
+  min-height: 28px !important;
+  padding: 4px 10px !important;
+  border: 1px solid var(--notion-border) !important;
+  border-radius: 6px !important;
+  background: var(--notion-bg) !important;
+  color: var(--notion-text-secondary) !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.pybullet-live-cluster span[data-state='online'] {
+  border-color: rgba(15, 123, 108, 0.25) !important;
+  background: rgba(15, 123, 108, 0.08) !important;
+  color: #0f7b6c !important;
+}
+
+.pybullet-live-cluster span[data-state='offline'] {
+  border-color: rgba(224, 62, 62, 0.25) !important;
+  background: rgba(224, 62, 62, 0.06) !important;
+  color: #c0392b !important;
+}
+
+.pybullet-sidecar {
+  right: 16px !important;
+  top: 76px !important;
+  padding: 10px !important;
+  gap: 8px !important;
+}
+
+.pybullet-stat-grid {
+  grid-template-columns: 1fr 1fr !important;
+  gap: 6px !important;
+}
+
+.pybullet-stat-grid span {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 34px !important;
+  padding: 6px 8px !important;
+  border: 1px solid var(--notion-border) !important;
+  border-radius: 6px !important;
+  background: var(--notion-bg) !important;
+  color: var(--notion-text) !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  white-space: normal !important;
+  text-align: center !important;
+  line-height: 1.25 !important;
+}
+
+.pybullet-feed-rail {
+  left: 16px !important;
+  bottom: 16px !important;
+  width: min(200px, calc(50vw - 32px)) !important;
+  padding: 6px !important;
+  gap: 4px !important;
+}
+
+.pybullet-feed-rail button {
+  min-height: 34px !important;
+  height: auto !important;
+  padding: 6px 10px !important;
+  border: 1px solid var(--notion-border) !important;
+  border-radius: 6px !important;
+  background: var(--notion-bg) !important;
+  color: var(--notion-text) !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.pybullet-feed-rail button.is-active {
+  background: var(--notion-accent-soft) !important;
+  border-color: rgba(35, 131, 226, 0.2) !important;
+  color: var(--notion-accent) !important;
+}
+
+.pybullet-feed-rail i {
+  width: 7px !important;
+  height: 7px !important;
+  background: #0f7b6c !important;
+  box-shadow: none !important;
+}
+
+.pybullet-feed-rail i[data-alive='false'] {
+  background: #d9730d !important;
+  box-shadow: none !important;
+}
+
+.pybullet-map {
+  background-color: #f7f6f3 !important;
+  border: 1px solid var(--notion-border) !important;
+  border-radius: 8px !important;
+  background-image:
+    linear-gradient(rgba(55, 53, 47, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(55, 53, 47, 0.06) 1px, transparent 1px) !important;
+}
+
+.pybullet-map i {
+  background: var(--notion-accent) !important;
+  box-shadow: none !important;
+}
+
+.pybullet-map i[data-alive='false'] {
+  background: var(--notion-text-tertiary) !important;
+}
+
+.pybullet-map__target {
+  background: #d9730d !important;
+  box-shadow: none !important;
+}
+
+.pybullet-camera-controls button {
+  background: #ffffff !important;
+  border: 1px solid var(--notion-border) !important;
+  color: var(--notion-text) !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  text-transform: none !important;
+  border-radius: 6px !important;
+}
+
+.pybullet-camera-controls button.is-active,
+.pybullet-camera-controls button:hover:not(:disabled) {
+  background: var(--notion-accent-soft) !important;
+  border-color: rgba(35, 131, 226, 0.25) !important;
+  color: var(--notion-accent) !important;
+}
+
+.pybullet-video-treatment {
+  opacity: 0 !important;
+}
+
+.pybullet-sim__empty {
+  background: rgba(255, 255, 255, 0.95) !important;
+  color: var(--notion-text) !important;
+}
+
+.pybullet-sim__empty span {
+  color: var(--notion-text-secondary) !important;
+}
+
+/* ── Gym / training ──────────────────────────────────────────────────────── */
+
+.gym-scene,
+.gym-stage,
+.composite-scene {
+  border-radius: var(--notion-radius-lg) !important;
+}
+
+.gym-stat-chip,
+.gym-bc-loader,
+.gym-training-panel,
+.bf-panel,
+.train-drawer {
+  background: var(--notion-bg-white) !important;
+  border: 1px solid var(--notion-border) !important;
+  box-shadow: var(--notion-shadow) !important;
+}
+
+.gym-stat-chip__label,
+.gym-bc-loader__meta,
+.gym-stat-chip__value {
+  font-family: 'Inter', sans-serif !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.gym-env-select {
+  background: var(--notion-bg-white) !important;
+  border-radius: var(--notion-radius) !important;
+}
+
+.gym-env-select option {
+  background: white !important;
+}
+
+/* ── Toast ───────────────────────────────────────────────────────────────── */
+
+.app-toast {
+  background: var(--notion-text) !important;
+  color: white !important;
+  border: none !important;
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 500 !important;
+  box-shadow: var(--notion-shadow-lg) !important;
+}
+
+/* ── Outcast Virus / Swarm dashboard ─────────────────────────────────────── */
+
+.cos-stage .pnl,
+.cos-stage .hunt-controls,
+.cos-stage .hunt-feed {
+  background: #ffffff !important;
+}
+
+.cos-stage .cmd-body,
+.cos-stage .hunt-metrics {
+  background: var(--notion-border) !important;
+}
+
+.cos-stage .hunt-metric {
+  background: #ffffff !important;
+}
+
+.cos-stage .hunt-section__head span,
+.cos-stage .hunt-section__head em,
+.cos-stage .hunt-metric__lab,
+.cos-stage .hunt-btn,
+.cos-stage .hunt-status {
+  font-family: 'Inter', sans-serif !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.cos-stage .hunt-btn--primary {
+  background: var(--notion-accent) !important;
+  border-color: var(--notion-accent) !important;
+  color: white !important;
+  border-radius: var(--notion-radius) !important;
+}
+
+.cos-stage .hunt-btn {
+  border-radius: var(--notion-radius) !important;
+}
+
+.cos-stage .clk .ck {
+  font-size: 11px;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.cos-stage .clk .cv {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* ── Shared control sizing (Notion-like) ─────────────────────────────────── */
+
+.sim-back-link,
+.menu-action,
+.nav-pill,
+.gym-train-btn,
+.gym-params-toggle,
+.gym-preset-toggle button {
+  min-height: 36px !important;
+  padding: 0 14px !important;
+  font-size: 13px !important;
+  line-height: 1.25 !important;
+  font-weight: 500 !important;
+  font-family: 'Inter', sans-serif !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  box-sizing: border-box !important;
+}
+
+.nav-pill {
+  min-height: 32px !important;
+  padding: 0 12px !important;
+}
+
+.gym-training-bar {
+  background: #ffffff !important;
+  padding: 12px 20px !important;
+  gap: 8px !important;
+}
+
+.gym-train-btn {
+  margin-left: 0 !important;
+  border-radius: 8px !important;
+  background: var(--notion-bg-white) !important;
+  border: 1px solid var(--notion-border) !important;
+  color: var(--notion-text) !important;
+  white-space: nowrap !important;
+}
+
+.gym-train-btn:hover:not(:disabled) {
+  background: rgba(55, 53, 47, 0.04) !important;
+  transform: none !important;
+}
+
+.gym-train-btn--launch {
+  background: var(--notion-accent) !important;
+  border-color: var(--notion-accent) !important;
+  color: #fff !important;
+}
+
+.gym-train-btn--launch:hover:not(:disabled) {
+  background: #1a73c7 !important;
+  border-color: #1a73c7 !important;
+}
+
+.gym-train-btn--stop {
+  border-color: rgba(224, 62, 62, 0.35) !important;
+  background: #fff !important;
+  color: #c0392b !important;
+}
+
+.gym-params-toggle,
+.gym-preset-toggle {
+  border-radius: 8px !important;
+}
+
+.gym-params-toggle:hover,
+.gym-params-toggle.is-active,
+.gym-preset-toggle button.is-active {
+  background: var(--notion-accent-soft) !important;
+  color: var(--notion-accent) !important;
+  border-color: transparent !important;
+}
+
+/* ── Gym practice page (light console) ───────────────────────────────────── */
+
+.gym-train-console {
+  background: var(--notion-bg) !important;
+  padding: 20px 24px 28px !important;
+  gap: 16px !important;
+}
+
+.gym-train-console__main,
+.gym-train-console__side,
+.gym-train-console__grid article,
+.gym-policy-card {
+  background: #ffffff !important;
+  border: 1px solid var(--notion-border) !important;
+  border-radius: var(--notion-radius-lg) !important;
+  box-shadow: var(--notion-shadow) !important;
+}
+
+.gym-train-console__main h2 {
+  font-size: clamp(1.5rem, 3vw, 2.25rem) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+}
+
+.gym-train-console__eyebrow,
+.gym-train-console__grid span,
+.gym-policy-card span {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  color: var(--notion-text-secondary) !important;
+}
+
+.gym-train-console__grid strong,
+.gym-policy-card strong {
+  font-size: 0.875rem !important;
+  font-weight: 400 !important;
+  line-height: 1.5 !important;
+  color: var(--notion-text) !important;
+}
+
+.gym-metrics-chart {
+  background: #ffffff !important;
+  border: 1px solid var(--notion-border) !important;
+}
+
+.gym-metrics-chart-placeholder {
+  font-size: 0.875rem !important;
+}
+
+.gym-stage-scene {
+  background: #f0f0ee !important;
+  padding: 16px 20px 0 !important;
+}
+
+.gym-stage-scene__preview {
+  border-radius: var(--notion-radius-lg) !important;
+  border: 1px solid var(--notion-border) !important;
+}
+
+.pybullet-feed-rail button {
+  min-height: 36px !important;
+  height: auto !important;
+  padding: 8px 12px !important;
+  font-size: 13px !important;
+}
+
+.cos-stage .hunt-controls > h4,
+.cos-stage .hunt-feed > h4 {
+  padding: 14px 18px !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  gap: 12px !important;
+  flex-wrap: wrap !important;
+}
+
+.cos-stage .hunt-status {
+  white-space: nowrap !important;
+}
